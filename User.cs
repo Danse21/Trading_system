@@ -1,15 +1,4 @@
 
-/*        
-- Username       
-- Password              
-+-----------
-+ Register()     
-+ Login()        
-+ Logout()       
-
-*/
-
-
 namespace App;
 
 class User

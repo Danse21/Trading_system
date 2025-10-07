@@ -7,6 +7,7 @@ using App;
 List<User> users = new List<User>();
 users.Add(new User("plick@fashion.se", "pass2word"));
 
+
 List<string> items = new List<string>();
 items.Add("Sneakers 42, white");
 items.Add("Jeans M, black");
@@ -30,7 +31,7 @@ while (running)
     try { Console.Clear(); }catch{};
     if (active_user != null)
     {
-        Console.WriteLine("..Welcome to Plick..");
+        Console.WriteLine("..Welcome to Plick. You are logged in!..");
         Console.WriteLine("..Buy, Sell and be inspired by secondhand mood..");
     }
 
